@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Comic Sans MS", "Chalkboard SE", sans-serif;
+
+  --color-primary: #FF6B6B;
+  --color-secondary: #4ECDC4;
+  --color-accent: #FFE66D;
+  --color-background: #F7FFF7;
+}
+
+body {
+  background: linear-gradient(135deg, #E0F7FA 0%, #FFF9C4 100%);
+  color: #1f2937;
+  font-family: var(--font-sans);
+  min-height: 100vh;
+}
